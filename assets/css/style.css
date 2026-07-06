@@ -1,0 +1,50 @@
+:root{
+
+    /* p */
+    --green-500: hsl(171, 66%, 44%);
+    --blue-100: hsl(233, 100%, 69%);
+
+    /* neutral colors */
+    --gray-700: hsl(210, 10%, 33%);
+    --gray-500: hsl(201, 11%, 66%);
+
+    /* font size */
+    --fs-18: 18px;
+    --ff-font-family: "Bai Jamjuree", sans-serif;
+}
+
+* {
+    font-family: var(--ff-bai);
+}
+
+header{
+    min-height: 100vh;
+}
+
+.logo {
+    margin-top: 180px;
+    margin-bottom: 60px;
+}
+
+p {
+    font-size: var(--fs-18);
+}
+
+.header-content {
+    max-width: 700px;
+}
+
+
+button{
+    border: none;
+    border-radius: 30px;
+    padding: 10px 19px;
+}
+
+.green-background {
+    background-color: var(--green-500);
+}
+
+.blue-background {
+    background-color: var(--blue-100);
+}
