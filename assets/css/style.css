@@ -1,50 +1,108 @@
-:root{
+:root {
+  /* primary color */
+  --green-500: hsl(171, 66%, 44%);
+  --blue-100: hsl(233, 100%, 69%);
 
-    /* p */
-    --green-500: hsl(171, 66%, 44%);
-    --blue-100: hsl(233, 100%, 69%);
+  /* Neutral */
+  --gray-700: hsl(210, 10%, 33%);
+  --gray-500: hsl(201, 11%, 66%);
 
-    /* neutral colors */
-    --gray-700: hsl(210, 10%, 33%);
-    --gray-500: hsl(201, 11%, 66%);
+  /* font size */
+  --fs-18: 18px;
 
-    /* font size */
-    --fs-18: 18px;
-    --ff-font-family: "Bai Jamjuree", sans-serif;
+  --ff-bai: "Bai Jamjuree", sans-serif;
 }
 
 * {
-    font-family: var(--ff-bai);
+  font-family: var(--ff-bai);
 }
 
-header{
+header {
+  height: 100vh;
+  /* margin-bottom: 50px; */
+}
+
+.overlay {
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+@media screen and (max-width: 576px) {
+  header {
     min-height: 100vh;
+    margin-bottom: 120px;
+  }
+
+  .overlay {
+    top: 50%;
+    left: 50%;
+    width: 100%;
+  }
 }
 
 .logo {
-    margin-top: 180px;
-    margin-bottom: 60px;
+  margin-bottom: 60px;
 }
 
 p {
-    font-size: var(--fs-18);
+  font-size: var(--fs-18);
 }
 
-.header-content {
-    max-width: 700px;
-}
-
-
-button{
-    border: none;
-    border-radius: 30px;
-    padding: 10px 19px;
+button {
+  border: none;
+  border-radius: 30px;
+  padding: 10px 19px;
 }
 
 .green-background {
-    background-color: var(--green-500);
+  background-color: var(--green-500);
 }
 
 .blue-background {
-    background-color: var(--blue-100);
+  background-color: var(--blue-100);
+}
+
+.content-top {
+  max-width: 700px;
+  padding: 20px;
+}
+
+.image-content {
+  margin-top: 100px;
+}
+
+.computer-img {
+  margin-left: -30px;
+  width: 90%;
+  /* max-width: 450px; */
+}
+
+.box p {
+  font-size: var(--fs-18);
+}
+
+.content {
+  padding: 70px 0 20px 60px;
+}
+
+.box {
+  width: 50%;
+}
+
+@media screen and (max-width: 576px) {
+  .image {
+    padding: 10px;
+  }
+  .computer-img {
+    margin-left: 0;
+  }
+  .box {
+    text-align: center;
+    margin-top: 50px;
+    width: 100%;
+  }
+  .content {
+    padding: 10px;
+  }
 }
